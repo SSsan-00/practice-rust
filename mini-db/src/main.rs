@@ -1,11 +1,11 @@
 mod database;
 mod storage;
 
+use std::io::{self, Write};
 use std::path::PathBuf;
-use storage::{FileStorage, Storage};
 
 use database::Database;
-use std::io::{self, Write};
+use storage::{FileStorage, Storage};
 
 enum Command {
     Exit,

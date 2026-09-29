@@ -1,3 +1,4 @@
 mini-db-v2
 name	taro
-message	Hello Rust world
+age	20
+region	shiga

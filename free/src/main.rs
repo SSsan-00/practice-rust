@@ -13,6 +13,11 @@ fn main() {
 
             println!("スレッドB: 合計 = {sum}");
         });
+
+        s.spawn(|| {
+            let slice = &numbers[0];
+            println!("sliceゲット: {}", slice);
+        });
     });
 
     println!("main: {:?}", numbers);

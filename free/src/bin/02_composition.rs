@@ -21,7 +21,5 @@ fn main() {
 }
 
 fn apply(f: fn(i32) -> i32, g: fn(i32) -> i32, x: i32) -> i32 {
-    let intermediate = f(x);
-
-    g(intermediate)
+    g(f(x))
 }

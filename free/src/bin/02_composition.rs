@@ -7,7 +7,7 @@ fn double(x: i32) -> i32 {
 }
 
 fn compose(f: fn(i32) -> i32, g: fn(i32) -> i32) -> impl Fn(i32) -> i32 {
-    |_x: i32| -> i32 { todo!() }
+    move |x: i32| -> i32 { g(f(x)) }
 }
 
 fn main() {
@@ -18,8 +18,4 @@ fn main() {
     assert_eq!(composed(-3), -4);
 
     println!("success!");
-}
-
-fn apply(f: fn(i32) -> i32, g: fn(i32) -> i32, x: i32) -> i32 {
-    g(f(x))
 }
